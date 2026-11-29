@@ -4,9 +4,10 @@ There is no version 0.1 because 0.1 created a base and 0.2 did minor fixes and r
 
 -----------------------
 
-This Folder contains all the robot code from team Atoms 
+This Folder contains all the robot code from Team Atoms 
 
+------------------------
 
-       Atoms
+       
 BIOGLOW | Save the Bees
        FLL
